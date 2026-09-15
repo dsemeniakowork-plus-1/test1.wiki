@@ -1,0 +1,8 @@
+Welcome to the test1 wiki!
+
+x^2+y_1=\sqrt[2]{z}+\frac{qwerty}{tosla}+\left(\begin{matrix}1 & 2\\ 3 & 4\\ 5 & 6\end{matrix}\right)=\int_1^1xdx
+
+$$x^2+y_1=\sqrt[2]{z}+\frac{qwerty}{tosla}+\left(\begin{matrix}1 & 2\\ 3 & 4\\ 5 & 6\end{matrix}\right)=\int_1^1xdx$$
+
+
+
